@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Coffiaa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero{
+max-width:800px;
+padding:20px;
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#ddd;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#c48b52;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:.3s;
+margin:5px;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+background:#d69b61;
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+color:#c48b52;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text p{
+line-height:1.8;
+color:#ccc;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#c48b52;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin-bottom:15px;
+color:#ccc;
+}
+
+footer{
+background:#0a0a0a;
+text-align:center;
+padding:20px;
+color:#999;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.8rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+<h1>Dear Coffiaa ☕</h1>
+<p>Fresh Coffee • Cozy Atmosphere • Open 24 Hours</p>
+
+<a href="https://wa.me/919999999999" class="btn">
+Order on WhatsApp
+</a>
+
+<a href="#menu" class="btn">
+View Menu
+</a>
+</div>
+</header>
+
+<section>
+<h2 class="title">About Us</h2>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+
+<div class="about-text">
+<p>
+Welcome to Dear Coffiaa. We serve premium coffee,
+refreshing beverages and delicious snacks in a warm
+and friendly environment. Whether you're here to
+work, relax or catch up with friends, we've got the
+perfect cup waiting for you.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="menu">
+<h2 class="title">Popular Menu</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3>Espresso</h3>
+<p>Strong & Rich Coffee</p>
+</div>
+
+<div class="card">
+<h3>Cappuccino</h3>
+<p>Classic Italian Coffee</p>
+</div>
+
+<div class="card">
+<h3>Cold Coffee</h3>
+<p>Refreshing & Creamy</p>
+</div>
+
+<div class="card">
+<h3>Chocolate Shake</h3>
+<p>Customer Favourite</p>
+</div>
+
+<div class="card">
+<h3>Veg Sandwich</h3>
+<p>Fresh & Crispy</p>
+</div>
+
+<div class="card">
+<h3>Brownie</h3>
+<p>Perfect Sweet Treat</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0">
+
+<img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247">
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+
+</div>
+</section>
+
+<section class="contact">
+<h2 class="title">Contact Us</h2>
+
+<p>📍 Kurla Camp Rd, Netaji Chowk, Ulhasnagar</p>
+
+<p>⭐ 4.6 Rating | 436+ Reviews</p>
+
+<p>🕒 Open 24 Hours</p>
+
+<a href="tel:+919999999999" class="btn">
+Call Now
+</a>
+
+<a href="https://wa.me/919999999999" class="btn">
+WhatsApp
+</a>
+</section>
+
+<footer>
+© 2026 Dear Coffiaa | Crafted with ❤️
+</footer>
+
+</body>
+</html>
